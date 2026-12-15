@@ -1,6 +1,6 @@
 cask "swarmhub" do
-  version "0.8.199,233,538289cb581e"
-  sha256 "494e04e6d7201a1160feb29d4a3f525cf0fb693cedd167a8d0f22c87bf16a730"
+  version "0.8.200,234,ec23c91d802c"
+  sha256 "021734e40c00734a77fca95c98821b7b284a82f3868f58711647372547c54b78"
 
   url "https://github.com/conrader/swarmhub/releases/download/v#{version.csv.first}/SwarmHub-#{version.csv.first}-#{version.csv.second}-#{version.csv.third}-x86_64-arm64.dmg"
   name "SwarmHub"
@@ -8,7 +8,7 @@ cask "swarmhub" do
   homepage "https://swarmhub.org/"
 
   livecheck do
-    url "https://github.com/conrader/swarmhub/releases/latest/download/appcast.xml"
+    url "https://github.com/conrader/swarmhub/releases/download/updates/appcast.xml"
     strategy :sparkle do |item|
       commit = item.url[/-(\h{12})-x86_64-arm64\.zip/i, 1]
       next if commit.blank?
