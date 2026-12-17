@@ -1,8 +1,8 @@
 cask "swarmhub" do
-  version "0.8.214"
+  version "0.8.214,248,a1eff333daef"
   sha256 "cdfb481ca059fa51f612502cd8e1bc42fee69f3222809f64165774de93489cb1"
 
-  url "https://github.com/conrader/swarmhub/releases/download/v#{version}/SwarmHub-#{version}-248-a1eff333daef-x86_64-arm64.dmg"
+  url "https://github.com/conrader/swarmhub/releases/download/v#{version.csv.first}/SwarmHub-#{version.csv.first}-#{version.csv.second}-#{version.csv.third}-x86_64-arm64.dmg"
   name "SwarmHub"
   desc "Chat app for running a team of AI coding agents"
   homepage "https://swarmhub.org/"
