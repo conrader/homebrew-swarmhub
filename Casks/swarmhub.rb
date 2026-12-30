@@ -1,6 +1,6 @@
 cask "swarmhub" do
-  version "0.8.278,310,1f5bc8e95d93"
-  sha256 "c359215cd14b91d163e3d140d5f5300db647dec6436402350f446a7a15f4d88d"
+  version "0.8.279,311,942062b020b8"
+  sha256 "daaf5bd7e1ebf6472644e32a07b94aa1e3f57ae48aec6526e6ab897ad394b445"
 
   url "https://github.com/conrader/swarmhub/releases/download/v#{version.csv.first}/SwarmHub-#{version.csv.first}-#{version.csv.second}-#{version.csv.third}-x86_64-arm64.dmg"
   name "SwarmHub"
